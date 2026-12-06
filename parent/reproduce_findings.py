@@ -3,11 +3,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-import sys
-
 source = Path(__file__).resolve().parent / "summaries"
-needed = [source / "monthly_panel.csv", source / "apple_summary.csv"]
-if not all(f.exists() for f in needed):
+import sys
+if not all((source / f).exists() for f in ("monthly_panel.csv", "apple_summary.csv")):
     sys.exit("Summary files not found in summaries/. Run the summarize step first; see README.")
 panel = pd.read_csv(source / "monthly_panel.csv")
 if panel.duplicated(["month","model"]).any():

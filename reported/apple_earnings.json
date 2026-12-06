@@ -1,0 +1,19 @@
+{
+  "candidates": 20,
+  "usable": 17,
+  "missing": 3,
+  "negative_mid_variance": 0,
+  "mid_above": 16,
+  "mid_rms_pct": 4.41,
+  "actual_rms_pct": 3.21,
+  "lower_pairs": 17,
+  "negative_lower_variance": 0,
+  "lower_above": 13,
+  "lower_rms_pct": 4.15,
+  "lower_actual_rms_pct": 3.21,
+  "lower_gap_pp": 0.94,
+  "loo_min_pp": 0.83,
+  "loo_max_pp": 1.44,
+  "loo_positive": 17,
+  "close_to_close_rms_pct": 3.2358958
+}
